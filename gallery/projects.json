@@ -1,0 +1,98 @@
+{
+  "building": [
+    {
+      "id": "agora",
+      "name": "Agora",
+      "url": "https://github.com/ersinkoc/Agora",
+      "description": "One console for your coding agents across Linux, macOS, and Windows."
+    },
+    {
+      "id": "zerostack",
+      "name": "ZeroStack",
+      "url": "https://github.com/badursun/zerostack-hosting-panel",
+      "description": "A lightweight, self-hosted platform for running and managing static websites."
+    },
+    {
+      "id": "selfdrive",
+      "name": "SelfDrive",
+      "url": "https://github.com/badursun/SelfDrive",
+      "description": "Orchestration for autonomous AI development agents and engineering workflows."
+    },
+    {
+      "id": "mac2fa",
+      "name": "Mac2FA",
+      "url": "https://github.com/badursun/Mac2FA",
+      "description": "Two-factor authentication, right from the macOS menu bar."
+    },
+    {
+      "id": "tellytab",
+      "name": "TellyTAB",
+      "url": "https://github.com/badursun/tellytab",
+      "description": "Smart TV style Chrome new tab page with liquid glass widgets, bookmarks, weather, to-dos and landscape photos."
+    },
+    {
+      "id": "terlik",
+      "name": "terlik.js",
+      "url": "https://github.com/badursun/terlik.js",
+      "description": "A zero-dependency, multilingual profanity detection and filtering engine."
+    },
+    {
+      "id": "fastborn",
+      "name": "FastBorn",
+      "url": "https://github.com/badursun/Fastborn",
+      "description": "An automated, bootable disk erasure tool with verification and reporting."
+    },
+    {
+      "id": "fastread",
+      "name": "FastRead",
+      "url": "https://fastread.md/",
+      "description": "A speed-reading experience for Markdown documents."
+    }
+  ],
+  "ventures": [
+    {
+      "id": "polarify",
+      "name": "Polarify",
+      "url": "https://polarify.co/",
+      "description": "Next-generation commerce infrastructure for B2B and B2C businesses."
+    },
+    {
+      "id": "terlikguard",
+      "name": "TerlikGuard",
+      "url": "https://terlikguard.com/",
+      "description": "Cross-platform, real-time community moderation and automation platform."
+    },
+    {
+      "id": "rabbitcms",
+      "name": "RabbitCMS",
+      "url": "https://adjans.com.tr",
+      "description": "A content management system designed for flexible web development."
+    }
+  ],
+  "archives": [
+    {
+      "id": "asp-dynamic-include",
+      "name": "ASP Dynamic Include",
+      "url": "https://github.com/badursun/ASP-Dynamic-Include",
+      "description": "Dynamic includes and execution"
+    },
+    {
+      "id": "asp-master-library",
+      "name": "Classic ASP Master Library",
+      "url": "https://github.com/badursun/ClassicASP-Master-Library",
+      "description": "Reusable development utilities"
+    },
+    {
+      "id": "asp-method-chaining",
+      "name": "Classic ASP Method Chaining",
+      "url": "https://github.com/badursun/Classic-ASP-Method-Chaining-Class",
+      "description": "Fluent interfaces"
+    },
+    {
+      "id": "asp-utilities",
+      "name": "Classic ASP Utilities",
+      "url": "https://github.com/badursun/classic-asp-utilities",
+      "description": "Practical tools for Classic ASP"
+    }
+  ]
+}

@@ -1,44 +1,112 @@
-<div align="center">
-
-# Anthony Burak Dursun
-
-**Software Engineer · Systems Architect · Open-Source Builder**
-
-*I build software. Then I build systems that can keep building it.*
-
-[Website](https://burakdursun.com) · [LinkedIn](https://www.linkedin.com/in/badursun/) · [GitHub](https://github.com/badursun?tab=repositories)
-
-</div>
-
----
-
 I've been writing software for over 17 years, from BASIC and Classic ASP to modern applications, infrastructure and autonomous development workflows.
 
 The tools have changed. The reason I use them hasn't: **make complicated things simpler, make unreliable things dependable, and automate the work that shouldn't need a human in the loop.**
 
 ## What I'm building
 
-| Project | Purpose |
-| :--- | :--- |
-| **[Agora](https://github.com/ersinkoc/Agora)** | One console for your coding agents across Linux, macOS, and Windows. |
-| **[ZeroStack](https://github.com/badursun/zerostack-hosting-panel)** | A lightweight, self-hosted platform for running and managing static websites. |
-| **[SelfDrive](https://github.com/badursun/SelfDrive)** | Orchestration for autonomous AI development agents and engineering workflows. |
-| **[Mac2FA](https://github.com/badursun/Mac2FA)** | Two-factor authentication, right from the macOS menu bar. |
-| **[TellyTAB](https://github.com/badursun/tellytab)** | Smart TV style Chrome new tab page with liquid glass widgets, bookmarks, weather, to-dos and landscape photos. |
-| **[terlik.js](https://github.com/badursun/terlik.js)** | A zero-dependency, multilingual profanity detection and filtering engine. |
-| **[FastBorn](https://github.com/badursun/Fastborn)** | An automated, bootable disk erasure tool with verification and reporting. |
-| **[FastRead](https://fastread.md/)** | A speed-reading experience for Markdown documents. |
+<!-- gallery:building -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ersinkoc/Agora">
+        <img src="gallery/agora.webp" width="100%" alt=""><br>
+        <strong>Agora</strong>
+      </a><br>
+      <sub>One console for your coding agents across Linux, macOS, and Windows.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/zerostack-hosting-panel">
+        <img src="gallery/zerostack.webp" width="100%" alt=""><br>
+        <strong>ZeroStack</strong>
+      </a><br>
+      <sub>A lightweight, self-hosted platform for running and managing static websites.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/SelfDrive">
+        <img src="gallery/selfdrive.webp" width="100%" alt=""><br>
+        <strong>SelfDrive</strong>
+      </a><br>
+      <sub>Orchestration for autonomous AI development agents and engineering workflows.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/Mac2FA">
+        <img src="gallery/mac2fa.webp" width="100%" alt=""><br>
+        <strong>Mac2FA</strong>
+      </a><br>
+      <sub>Two-factor authentication, right from the macOS menu bar.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/tellytab">
+        <img src="gallery/tellytab.webp" width="100%" alt=""><br>
+        <strong>TellyTAB</strong>
+      </a><br>
+      <sub>Smart TV style Chrome new tab page with liquid glass widgets, bookmarks, weather, to-dos and landscape photos.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/terlik.js">
+        <img src="gallery/terlik.webp" width="100%" alt=""><br>
+        <strong>terlik.js</strong>
+      </a><br>
+      <sub>A zero-dependency, multilingual profanity detection and filtering engine.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/Fastborn">
+        <img src="gallery/fastborn.webp" width="100%" alt=""><br>
+        <strong>FastBorn</strong>
+      </a><br>
+      <sub>An automated, bootable disk erasure tool with verification and reporting.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://fastread.md/">
+        <img src="gallery/fastread.webp" width="100%" alt=""><br>
+        <strong>FastRead</strong>
+      </a><br>
+      <sub>A speed-reading experience for Markdown documents.</sub>
+    </td>
+  </tr>
+</table>
+<!-- /gallery:building -->
 
 ## Products & Ventures
 
 Beyond open source, I build independent products focused on 
 commerce, automation and digital infrastructure.
 
-| Product | Purpose |
-| :--- | :--- |
-| **[Polarify](https://polarify.co/)** | Next-generation commerce infrastructure for B2B and B2C businesses. |
-| **[TerlikGuard](https://terlikguard.com/)** | Cross-platform, real-time community moderation and automation platform. |
-| **[RabbitCMS](https://adjans.com.tr)** | A content management system designed for flexible web development. |
+<!-- gallery:ventures -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://polarify.co/">
+        <img src="gallery/polarify.webp" width="100%" alt=""><br>
+        <strong>Polarify</strong>
+      </a><br>
+      <sub>Next-generation commerce infrastructure for B2B and B2C businesses.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://terlikguard.com/">
+        <img src="gallery/terlikguard.webp" width="100%" alt=""><br>
+        <strong>TerlikGuard</strong>
+      </a><br>
+      <sub>Cross-platform, real-time community moderation and automation platform.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://adjans.com.tr">
+        <img src="gallery/rabbitcms.webp" width="47%" alt=""><br>
+        <strong>RabbitCMS</strong>
+      </a><br>
+      <sub>A content management system designed for flexible web development.</sub>
+    </td>
+  </tr>
+</table>
+<!-- /gallery:ventures -->
 
 ## My engineering fingerprint
 
@@ -54,12 +122,42 @@ My work lives where application development meets system design: TypeScript, Jav
 
 Classic ASP is where a large part of my engineering history lives. These projects are a reminder that a language's age doesn't determine the quality of the ideas built with it.
 
-| Repository | Focus |
-| :--- | :--- |
-| [ASP Dynamic Include](https://github.com/badursun/ASP-Dynamic-Include) | Dynamic includes and execution |
-| [Classic ASP Master Library](https://github.com/badursun/ClassicASP-Master-Library) | Reusable development utilities |
-| [Classic ASP Method Chaining](https://github.com/badursun/Classic-ASP-Method-Chaining-Class) | Fluent interfaces |
-| [Classic ASP Utilities](https://github.com/badursun/classic-asp-utilities) | Practical tools for Classic ASP |
+<!-- gallery:archives -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/ASP-Dynamic-Include">
+        <img src="gallery/asp-dynamic-include.webp" width="100%" alt=""><br>
+        <strong>ASP Dynamic Include</strong>
+      </a><br>
+      <sub>Dynamic includes and execution</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/ClassicASP-Master-Library">
+        <img src="gallery/asp-master-library.webp" width="100%" alt=""><br>
+        <strong>Classic ASP Master Library</strong>
+      </a><br>
+      <sub>Reusable development utilities</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/Classic-ASP-Method-Chaining-Class">
+        <img src="gallery/asp-method-chaining.webp" width="100%" alt=""><br>
+        <strong>Classic ASP Method Chaining</strong>
+      </a><br>
+      <sub>Fluent interfaces</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/badursun/classic-asp-utilities">
+        <img src="gallery/asp-utilities.webp" width="100%" alt=""><br>
+        <strong>Classic ASP Utilities</strong>
+      </a><br>
+      <sub>Practical tools for Classic ASP</sub>
+    </td>
+  </tr>
+</table>
+<!-- /gallery:archives -->
 
 ## Small tools, real problems
 
@@ -70,6 +168,8 @@ Classic ASP is where a large part of my engineering history lives. These project
 <div align="center">
 
 **Good code solves the problem. Good systems keep solving it.**
+
+[Website](https://burakdursun.com) · [LinkedIn](https://www.linkedin.com/in/badursun/) · [GitHub](https://github.com/badursun?tab=repositories)
 
 `badursun [at] gmail.com`
 
