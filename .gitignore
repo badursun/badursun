@@ -1,3 +1,5 @@
 # Local originals, brand references and generation notes
 /artwork/
 .DS_Store
+node_modules/
+profile-preview.html

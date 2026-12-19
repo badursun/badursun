@@ -1,4 +1,5 @@
-// Run with Node.js from any directory. No npm dependencies.
+// Run npm ci once, then npm run build.
+import { render } from "../profile/render.mjs";
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const file = path => new URL(path, import.meta.url);
@@ -121,19 +122,15 @@ function gallery(entries, columns) {
   return `<p align="center">\n${items.map(item => link(item, columns)).join('\n')}\n</p>`;
 }
 
-let text = readFileSync(readme, 'utf8');
-for (const section of ['building', 'ventures', 'archives']) {
-  const start = `<!-- gallery:${section} -->`;
-  const end = `<!-- /gallery:${section} -->`;
-  const left = text.indexOf(start);
-  const right = text.indexOf(end);
-  if (left < 0 || right < left || left !== text.lastIndexOf(start) || right !== text.lastIndexOf(end)) {
-    throw new Error(`Check README markers for ${section}`);
-  }
-  const columns = section === 'ventures' ? 3 : 2;
-  text = text.slice(0, left + start.length) + '\n' + gallery(projects[section], columns)
-    + '\n' + text.slice(right);
-}
+const profile = JSON.parse(readFileSync(file('../profile.json'), 'utf8'));
+const assets = new Map();
+const text = render(profile, {
+  building: gallery(projects.building, 2),
+  ventures: gallery(projects.ventures, 3),
+  archives: gallery(projects.archives, 2)
+}, (name, artwork) => assets.set(name, artwork));
 mkdirSync(file('cards/'), { recursive: true });
+mkdirSync(file('../profile/assets/'), { recursive: true });
 for (const [id, body] of cards) writeFileSync(file(`cards/${id}.svg`), body);
+for (const [name, body] of assets) writeFileSync(file(`../profile/assets/${name}.svg`), body);
 writeFileSync(readme, text);

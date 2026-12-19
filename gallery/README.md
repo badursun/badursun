@@ -6,7 +6,7 @@ Each card uses a 16:9 WebP file and an entry in [projects.json](projects.json). 
 
 1. Pick `building`, `ventures` or `archives`. Add an entry like the one below or edit the existing entry.
 2. Save the matching cover as `gallery/example-project.webp`. Use a unique lowercase ID with digits or hyphens as needed.
-3. Run `node gallery/build.mjs` from the repository root. Review the cards on narrow and wide screens. Commit the source cover, catalog, generated SVG files in `gallery/cards/` and updated README together.
+3. After the initial `npm ci`, run `npm run preview` from the repository root. Review the cards on narrow and wide screens. Commit the source cover, catalog, generated SVG files in `gallery/cards/` and updated README together.
 
 ```json
 {
@@ -17,7 +17,7 @@ Each card uses a 16:9 WebP file and an entry in [projects.json](projects.json). 
 }
 ```
 
-The script uses only Node.js built-ins. Each SVG embeds its WebP cover and includes two text layouts for different display sizes. The README links the whole card and repeats the full name and description in its alt text. Edit the JSON and WebP sources, then rebuild. Remove obsolete SVG files when retiring a project. It replaces the HTML inside the three pairs of gallery comments. Edit other profile text directly in the root README.
+Each SVG embeds its WebP cover and includes two text layouts for different display sizes. The README links the whole card and repeats the full name and description in its alt text. Edit the JSON and WebP sources, then rebuild. Remove obsolete SVG files when retiring a project. Edit the rest of the profile in [profile.json](../profile.json). See [the profile guide](../profile/README.md) for build instructions.
 
 ## Art direction
 
@@ -31,5 +31,5 @@ The original artwork, references and project prompts live in the local `artwork/
 
 ```sh
 cwebp -resize 896 504 -q 88 -m 6 artwork/example-project.png -o gallery/example-project.webp
-node gallery/build.mjs
+npm run build
 ```

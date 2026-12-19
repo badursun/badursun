@@ -1,0 +1,109 @@
+{
+  "theme": {
+    "handwriting": "caveat",
+    "ink": "#F3F6FA",
+    "accent": "#7CBFFF",
+    "paper": "#080D14",
+    "panel": "#05080C",
+    "body": "#C5D0DF"
+  },
+  "intro": {
+    "lead": "I’ve been writing software for 20+ years.",
+    "highlight": "20+ years",
+    "note": "I started with BASIC and Classic ASP. Today I build apps, manage infrastructure and get coding agents to work together.",
+    "signoff": "Burak"
+  },
+  "sections": [
+    {
+      "kind": "building",
+      "title": "What I’m building"
+    },
+    {
+      "kind": "ventures",
+      "title": "Products & Ventures",
+      "intro": "Beyond open source, I build products for commerce, automation and digital infrastructure."
+    },
+    {
+      "kind": "engineering",
+      "title": "My engineering fingerprint",
+      "timeline": [
+        "BASIC",
+        "Classic ASP",
+        "Modern web",
+        "Infrastructure",
+        "Autonomous systems"
+      ],
+      "note": "The tools have changed. I still want to make complicated things simpler, make unreliable things dependable and automate the work that shouldn’t need a human in the loop.",
+      "stack": [
+        {
+          "icon": "code",
+          "items": [
+            "TypeScript",
+            "JavaScript",
+            "Node.js",
+            "Go"
+          ]
+        },
+        {
+          "icon": "server",
+          "items": [
+            "Databases",
+            "Linux",
+            "Containers",
+            "Self-hosting"
+          ]
+        },
+        {
+          "icon": "workflow",
+          "items": [
+            "AI-assisted engineering",
+            "Autonomous agents"
+          ]
+        }
+      ],
+      "rule": "I choose the simplest architecture that survives real-world use. Security, observability and recovery are part of the design."
+    },
+    {
+      "kind": "archives",
+      "title": "The archives",
+      "intro": "Classic ASP is where I learned much of my craft. These projects still have something to teach me."
+    },
+    {
+      "kind": "tools",
+      "title": "Small tools, real problems",
+      "links": [
+        {
+          "icon": "globe",
+          "label": "Cloudflare DNS Template Generator",
+          "url": "https://badursun.github.io/Cloudflare-DNS-Template-Generator/"
+        },
+        {
+          "icon": "mail",
+          "label": "HTML Email Signature Generator",
+          "url": "https://badursun.github.io/HTML-Email-Sign-Creator/"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "line": "Good code solves the problem. Good systems keep solving it.",
+    "links": [
+      {
+        "icon": "globe",
+        "label": "Website",
+        "url": "https://burakdursun.com"
+      },
+      {
+        "icon": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/badursun/"
+      },
+      {
+        "icon": "code",
+        "label": "GitHub",
+        "url": "https://github.com/badursun?tab=repositories"
+      }
+    ],
+    "contact": "badursun [at] gmail.com"
+  }
+}
