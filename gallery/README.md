@@ -1,6 +1,6 @@
 # Maintaining the profile gallery
 
-Each card uses a 16:9 WebP file and an entry in [projects.json](projects.json). The order in each array is the order on the profile. On wide screens, Products & Ventures uses three columns and the other sections use two. The cards wrap into two columns at intermediate widths and one on phones. The layout accounts for the profile sidebar appearing at 768px. Each final row is centered.
+Each card uses a 16:9 WebP file and an entry in [projects.json](projects.json). The order in each array is the order on the profile. On wide screens, What I’m building and Products & Ventures use three columns. The archive gallery uses two. The cards wrap into two columns at intermediate widths and one on phones. The layout accounts for the profile sidebar appearing at 768px. Each final row is centered.
 
 ## Add or edit a project
 

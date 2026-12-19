@@ -47,6 +47,12 @@
       "name": "FastRead",
       "url": "https://fastread.md/",
       "description": "A speed-reading experience for Markdown documents."
+    },
+    {
+      "id": "locam",
+      "name": "loCAM",
+      "url": "https://github.com/badursun/loCAM",
+      "description": "Records RTSP camera footage directly to your NAS without a cloud service."
     }
   ],
   "ventures": [

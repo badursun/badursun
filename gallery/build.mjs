@@ -125,7 +125,7 @@ function gallery(entries, columns) {
 const profile = JSON.parse(readFileSync(file('../profile.json'), 'utf8'));
 const assets = new Map();
 const text = render(profile, {
-  building: gallery(projects.building, 2),
+  building: gallery(projects.building, 3),
   ventures: gallery(projects.ventures, 3),
   archives: gallery(projects.archives, 2)
 }, (name, artwork) => assets.set(name, artwork));
