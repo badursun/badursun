@@ -5,72 +5,16 @@ The tools have changed. The reason I use them hasn't: **make complicated things 
 ## What I'm building
 
 <!-- gallery:building -->
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ersinkoc/Agora">
-        <img src="gallery/agora.webp" width="100%" alt=""><br>
-        <strong>Agora</strong>
-      </a><br>
-      <sub>One console for your coding agents across Linux, macOS, and Windows.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/zerostack-hosting-panel">
-        <img src="gallery/zerostack.webp" width="100%" alt=""><br>
-        <strong>ZeroStack</strong>
-      </a><br>
-      <sub>A lightweight, self-hosted platform for running and managing static websites.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/SelfDrive">
-        <img src="gallery/selfdrive.webp" width="100%" alt=""><br>
-        <strong>SelfDrive</strong>
-      </a><br>
-      <sub>Orchestration for autonomous AI development agents and engineering workflows.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/Mac2FA">
-        <img src="gallery/mac2fa.webp" width="100%" alt=""><br>
-        <strong>Mac2FA</strong>
-      </a><br>
-      <sub>Two-factor authentication, right from the macOS menu bar.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/tellytab">
-        <img src="gallery/tellytab.webp" width="100%" alt=""><br>
-        <strong>TellyTAB</strong>
-      </a><br>
-      <sub>Smart TV style Chrome new tab page with liquid glass widgets, bookmarks, weather, to-dos and landscape photos.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/terlik.js">
-        <img src="gallery/terlik.webp" width="100%" alt=""><br>
-        <strong>terlik.js</strong>
-      </a><br>
-      <sub>A zero-dependency, multilingual profanity detection and filtering engine.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/Fastborn">
-        <img src="gallery/fastborn.webp" width="100%" alt=""><br>
-        <strong>FastBorn</strong>
-      </a><br>
-      <sub>An automated, bootable disk erasure tool with verification and reporting.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://fastread.md/">
-        <img src="gallery/fastread.webp" width="100%" alt=""><br>
-        <strong>FastRead</strong>
-      </a><br>
-      <sub>A speed-reading experience for Markdown documents.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ersinkoc/Agora"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/agora.svg"><img src="gallery/cards/agora.svg" width="49%" alt="Agora — One console for your coding agents across Linux, macOS, and Windows."></picture></a>
+  <a href="https://github.com/badursun/zerostack-hosting-panel"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/zerostack.svg"><img src="gallery/cards/zerostack.svg" width="49%" alt="ZeroStack — A lightweight, self-hosted platform for running and managing static websites."></picture></a>
+  <a href="https://github.com/badursun/SelfDrive"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/selfdrive.svg"><img src="gallery/cards/selfdrive.svg" width="49%" alt="SelfDrive — Orchestration for autonomous AI development agents and engineering workflows."></picture></a>
+  <a href="https://github.com/badursun/Mac2FA"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/mac2fa.svg"><img src="gallery/cards/mac2fa.svg" width="49%" alt="Mac2FA — Two-factor authentication, right from the macOS menu bar."></picture></a>
+  <a href="https://github.com/badursun/tellytab"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/tellytab.svg"><img src="gallery/cards/tellytab.svg" width="49%" alt="TellyTAB — Smart TV style Chrome new tab page with liquid glass widgets, bookmarks, weather, to-dos and landscape photos."></picture></a>
+  <a href="https://github.com/badursun/terlik.js"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/terlik.svg"><img src="gallery/cards/terlik.svg" width="49%" alt="terlik.js — A zero-dependency, multilingual profanity detection and filtering engine."></picture></a>
+  <a href="https://github.com/badursun/Fastborn"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/fastborn.svg"><img src="gallery/cards/fastborn.svg" width="49%" alt="FastBorn — An automated, bootable disk erasure tool with verification and reporting."></picture></a>
+  <a href="https://fastread.md/"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/fastread.svg"><img src="gallery/cards/fastread.svg" width="49%" alt="FastRead — A speed-reading experience for Markdown documents."></picture></a>
+</p>
 <!-- /gallery:building -->
 
 ## Products & Ventures
@@ -79,31 +23,11 @@ Beyond open source, I build independent products focused on
 commerce, automation and digital infrastructure.
 
 <!-- gallery:ventures -->
-<table>
-  <tr>
-    <td width="33.33%" align="center" valign="top">
-      <a href="https://polarify.co/">
-        <img src="gallery/polarify.webp" width="100%" alt=""><br>
-        <strong>Polarify</strong>
-      </a><br>
-      <sub>Next-generation commerce infra&shy;structure for B2B and B2C businesses.</sub>
-    </td>
-    <td width="33.33%" align="center" valign="top">
-      <a href="https://terlikguard.com/">
-        <img src="gallery/terlikguard.webp" width="100%" alt=""><br>
-        <strong>Terlik&#8203;Guard</strong>
-      </a><br>
-      <sub>Cross-platform, real-time community moderation and automation platform.</sub>
-    </td>
-    <td width="33.33%" align="center" valign="top">
-      <a href="https://adjans.com.tr">
-        <img src="gallery/rabbitcms.webp" width="100%" alt=""><br>
-        <strong>Rabbit&#8203;CMS</strong>
-      </a><br>
-      <sub>A content manage&shy;ment system designed for flexible web develop&shy;ment.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://polarify.co/"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/polarify.svg"><source media="(max-width: 1151px)" width="49%" srcset="gallery/cards/polarify.svg"><img src="gallery/cards/polarify.svg" width="32%" alt="Polarify — Next-generation commerce infrastructure for B2B and B2C businesses."></picture></a>
+  <a href="https://terlikguard.com/"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/terlikguard.svg"><source media="(max-width: 1151px)" width="49%" srcset="gallery/cards/terlikguard.svg"><img src="gallery/cards/terlikguard.svg" width="32%" alt="TerlikGuard — Cross-platform, real-time community moderation and automation platform."></picture></a>
+  <a href="https://adjans.com.tr"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/rabbitcms.svg"><source media="(max-width: 1151px)" width="49%" srcset="gallery/cards/rabbitcms.svg"><img src="gallery/cards/rabbitcms.svg" width="32%" alt="RabbitCMS — A content management system designed for flexible web development."></picture></a>
+</p>
 <!-- /gallery:ventures -->
 
 ## My engineering fingerprint
@@ -121,40 +45,12 @@ My work lives where application development meets system design: TypeScript, Jav
 Classic ASP is where a large part of my engineering history lives. These projects are a reminder that a language's age doesn't determine the quality of the ideas built with it.
 
 <!-- gallery:archives -->
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/ASP-Dynamic-Include">
-        <img src="gallery/asp-dynamic-include.webp" width="100%" alt=""><br>
-        <strong>ASP Dynamic Include</strong>
-      </a><br>
-      <sub>Dynamic includes and execution</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/ClassicASP-Master-Library">
-        <img src="gallery/asp-master-library.webp" width="100%" alt=""><br>
-        <strong>Classic ASP Master Library</strong>
-      </a><br>
-      <sub>Reusable development utilities</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/Classic-ASP-Method-Chaining-Class">
-        <img src="gallery/asp-method-chaining.webp" width="100%" alt=""><br>
-        <strong>Classic ASP Method Chaining</strong>
-      </a><br>
-      <sub>Fluent interfaces</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/badursun/classic-asp-utilities">
-        <img src="gallery/asp-utilities.webp" width="100%" alt=""><br>
-        <strong>Classic ASP Utilities</strong>
-      </a><br>
-      <sub>Practical tools for Classic ASP</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/badursun/ASP-Dynamic-Include"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/asp-dynamic-include.svg"><img src="gallery/cards/asp-dynamic-include.svg" width="49%" alt="ASP Dynamic Include — Dynamic includes and execution"></picture></a>
+  <a href="https://github.com/badursun/ClassicASP-Master-Library"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/asp-master-library.svg"><img src="gallery/cards/asp-master-library.svg" width="49%" alt="Classic ASP Master Library — Reusable development utilities"></picture></a>
+  <a href="https://github.com/badursun/Classic-ASP-Method-Chaining-Class"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/asp-method-chaining.svg"><img src="gallery/cards/asp-method-chaining.svg" width="49%" alt="Classic ASP Method Chaining — Fluent interfaces"></picture></a>
+  <a href="https://github.com/badursun/classic-asp-utilities"><picture><source media="(max-width: 619px), (min-width: 768px) and (max-width: 899px)" width="99%" srcset="gallery/cards/asp-utilities.svg"><img src="gallery/cards/asp-utilities.svg" width="49%" alt="Classic ASP Utilities — Practical tools for Classic ASP"></picture></a>
+</p>
 <!-- /gallery:archives -->
 
 ## Small tools, real problems
