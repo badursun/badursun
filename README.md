@@ -1,4 +1,4 @@
-I've been writing software for over 17 years, from BASIC and Classic ASP to modern applications, infrastructure and autonomous development workflows.
+I've been writing software for 20+ years, from BASIC and Classic ASP to modern applications, infrastructure and autonomous development workflows.
 
 The tools have changed. The reason I use them hasn't: **make complicated things simpler, make unreliable things dependable, and automate the work that shouldn't need a human in the loop.**
 
