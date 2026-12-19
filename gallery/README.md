@@ -1,6 +1,6 @@
 # Maintaining the profile gallery
 
-Each card uses a 16:9 WebP file and an entry in [projects.json](projects.json). The order in each array is the order on the profile. The last card is centered when a section has an odd number of projects.
+Each card uses a 16:9 WebP file and an entry in [projects.json](projects.json). The order in each array is the order on the profile. Products & Ventures uses three columns. The other sections use two. A single card in the final row is centered.
 
 ## Add or edit a project
 

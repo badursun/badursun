@@ -81,28 +81,26 @@ commerce, automation and digital infrastructure.
 <!-- gallery:ventures -->
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33.33%" align="center" valign="top">
       <a href="https://polarify.co/">
         <img src="gallery/polarify.webp" width="100%" alt=""><br>
         <strong>Polarify</strong>
       </a><br>
-      <sub>Next-generation commerce infrastructure for B2B and B2C businesses.</sub>
+      <sub>Next-generation commerce infra&shy;structure for B2B and B2C businesses.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33.33%" align="center" valign="top">
       <a href="https://terlikguard.com/">
         <img src="gallery/terlikguard.webp" width="100%" alt=""><br>
-        <strong>TerlikGuard</strong>
+        <strong>Terlik&#8203;Guard</strong>
       </a><br>
       <sub>Cross-platform, real-time community moderation and automation platform.</sub>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="33.33%" align="center" valign="top">
       <a href="https://adjans.com.tr">
-        <img src="gallery/rabbitcms.webp" width="47%" alt=""><br>
-        <strong>RabbitCMS</strong>
+        <img src="gallery/rabbitcms.webp" width="100%" alt=""><br>
+        <strong>Rabbit&#8203;CMS</strong>
       </a><br>
-      <sub>A content management system designed for flexible web development.</sub>
+      <sub>A content manage&shy;ment system designed for flexible web develop&shy;ment.</sub>
     </td>
   </tr>
 </table>
